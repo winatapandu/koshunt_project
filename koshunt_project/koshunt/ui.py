@@ -8,7 +8,7 @@ FASILITAS_PILIHAN = ["WiFi", "AC", "Kamar Mandi Dalam", "Kasur", "Lemari",
 
 # Label kolom di tabel -> nama atribut pada objek Kos.
 KOLOM_TABEL = {
-    "ID": "id_kos", "Nama Kos": "nama", "Tipe": "tipe", "Harga/bulan": "harga",
+    "ID": "id_kos", "Nama Kos": "nama","Alamat": "alamat", "Tipe": "tipe", "Harga/bulan": "harga",
     "Jarak (km)": "jarak_km", "Fasilitas": "fasilitas", "Status": "status",
 }
 LABEL_URUT = ["ID", "Nama Kos", "Tipe", "Harga/bulan", "Jarak (km)", "Status"]
@@ -181,8 +181,8 @@ class KosHuntApp:
         bingkai.pack(fill="both", expand=True, padx=10, pady=4)
         self.tabel = ttk.Treeview(bingkai, columns=list(KOLOM_TABEL.values()),
                                   show="headings", selectmode="browse")
-        lebar = {"id_kos": 60, "nama": 190, "tipe": 70, "harga": 110,
-                 "jarak_km": 80, "fasilitas": 400, "status": 80}
+        lebar = {"id_kos": 60, "nama": 180, "alamat": 130,"tipe": 70, "harga": 110,
+                 "jarak_km": 80, "fasilitas": 300, "status": 80}
         for label, atribut in KOLOM_TABEL.items():
             # Klik judul kolom = urutkan berdasarkan kolom tersebut.
             self.tabel.heading(atribut, text=label,
@@ -236,7 +236,7 @@ class KosHuntApp:
         self.tabel.delete(*self.tabel.get_children())
         for k in daftar:
             self.tabel.insert("", "end", iid=k.id_kos, values=(
-                k.id_kos, k.nama, k.tipe, format_rupiah(k.harga),
+                k.id_kos, k.nama, k.alamat, k.tipe, format_rupiah(k.harga),
                 f"{k.jarak_km:g}", k.fasilitas.replace(";", ", "), k.status))
         st = self.service.statistik(daftar)
         if st["jumlah"]:
