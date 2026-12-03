@@ -1,0 +1,16 @@
+id_kos,nama,alamat,tipe,harga,jarak_km,fasilitas,status
+K001,Kos Mawar Unila,Gedong Meneng,Putri,650000,0.4,WiFi;Kasur;Lemari;Listrik Termasuk,Tersedia
+K002,Kos Rajabasa Indah,Rajabasa,Putra,550000,0.8,WiFi;Kasur;Parkir Motor,Tersedia
+K003,Kos Melati Eksklusif,Kampung Baru,Putri,1100000,1.2,WiFi;AC;Kamar Mandi Dalam;Kasur;Lemari,Penuh
+K004,Kos Pak Haji Darto,Gedong Meneng,Campur,500000,0.6,Kasur;Lemari;Parkir Motor,Tersedia
+K005,Kos Garuda Residence,Way Halim,Putra,950000,3.5,WiFi;AC;Kamar Mandi Dalam;Parkir Motor,Tersedia
+K006,Kos Bunga Kampus,Rajabasa,Putri,700000,0.5,WiFi;Kamar Mandi Dalam;Kasur;Lemari,Tersedia
+K007,Kos Sinar Mas,Labuhan Ratu,Campur,600000,2.8,WiFi;Kasur;Dapur Bersama,Penuh
+K008,Kos Sakura Premium,Kedaton,Putri,1300000,2.2,WiFi;AC;Kamar Mandi Dalam;Kasur;Lemari;Listrik Termasuk,Tersedia
+K009,Kos Bang Jali,Rajabasa,Putra,450000,1.0,Kasur;Parkir Motor,Tersedia
+K010,Kos Cendana,Kampung Baru,Putra,800000,1.5,WiFi;AC;Kasur;Lemari,Tersedia
+K011,Kos Pelangi,Gedong Meneng,Putri,750000,0.3,WiFi;Kamar Mandi Dalam;Kasur;Listrik Termasuk,Tersedia
+K012,Kos Harmoni,Sukarame,Campur,850000,4.1,WiFi;AC;Parkir Motor;Dapur Bersama,Tersedia
+K013,Kos Anggrek,Way Halim,Putri,900000,3.2,WiFi;AC;Kamar Mandi Dalam;Kasur,Penuh
+K014,Kos Mahasiswa Jaya,Rajabasa,Putra,500000,0.7,WiFi;Kasur;Lemari,Tersedia
+K015,Kos Dahlia,Labuhan Ratu,Putri,680000,2.5,WiFi;Kasur;Lemari;Dapur Bersama,Tersedia
